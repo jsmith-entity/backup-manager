@@ -1,0 +1,4 @@
+(executable
+ (public_name backup-mgr)
+ (name main)
+ (libraries backup_mgr))
